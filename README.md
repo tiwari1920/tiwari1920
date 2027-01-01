@@ -10,8 +10,9 @@
 | Project | About |
 | :-- | :-- |
 | **Margiq AI** | Road damage reporting with an Android app, Django API and YOLO detection *(in development)* |
-| [**AI Chatbot**](https://github.com/tiwari1920/ai-chatbot) | AI-powered conversational chatbot built with Python |
-| **JMB** | Professional website for a security agency |
-| [**Portfolio Website**](https://github.com/tiwari1920/My-Portfolio-Website) | My education and qualifications |
+| **AI Resume Analyzer** | Analyzes resumes using AI |
+| **ScamLens** | Helps users spot potential scams |
+| **CampusFind** | Lost and found platform for campus |
+| **ShopVerse** | Online shopping web application |
 
-**More projects:** ScamLens · GridClash · ShopVerse · Personal Expense Tracker · Library Management · AI Resume Tool · Smart Lost & Found
+**More projects:** [AI Chatbot](https://github.com/tiwari1920/ai-chatbot) · JMB · [Portfolio Website](https://github.com/tiwari1920/My-Portfolio-Website) · GridClash · Personal Expense Tracker · Library Management

@@ -1,16 +1,17 @@
-## Hi there 👋
+<img src="./assets/dashboard.svg" width="100%" alt="GitHub dashboard of Satyam Tiwari"/>
 
-<!--
-**tiwari1920/tiwari1920** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://www.linkedin.com/in/tiwarisatyam20221920">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:iamsatyampandit@gmail.com">Email</a>
+</p>
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | About |
+| :-- | :-- |
+| **Margiq AI** | Road damage reporting with an Android app, Django API and YOLO detection *(in development)* |
+| [**AI Chatbot**](https://github.com/tiwari1920/ai-chatbot) | AI-powered conversational chatbot built with Python |
+| **JMB** | Professional website for a security agency |
+| [**Portfolio Website**](https://github.com/tiwari1920/My-Portfolio-Website) | My education and qualifications |
+
+**More projects:** ScamLens · GridClash · ShopVerse · Personal Expense Tracker · Library Management · AI Resume Tool · Smart Lost & Found

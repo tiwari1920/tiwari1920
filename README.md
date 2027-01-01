@@ -15,4 +15,4 @@
 | **CampusFind** | Lost and found platform for campus |
 | **ShopVerse** | Online shopping web application |
 
-**More projects:** [AI Chatbot](https://github.com/tiwari1920/ai-chatbot) · [Portfolio Website](https://github.com/tiwari1920/My-Portfolio-Website) · GridClash · Personal Expense Tracker · Library Management
+**More projects:** AI ChatBot · Portfolio Website · GridClash · Personal Expense Tracker · Library Management
